@@ -5,7 +5,7 @@ A simple lane detection pipeline using classical CV and a tiny CNN to transform 
 
 A real-time lane-detection and steering-control system for a small autonomous robot, built with OpenCV and PyTorch. It turns raw video into a clean bird's-eye lane mask, fits the lane boundaries, computes a PID steering command, and streams it to a Raspberry Pi. A small CNN scores the quality of every mask, and the system uses that score to **tune its own vision parameters** when conditions change.
 
-<!-- TODO: replace with your own images / GIF -->
+
 ![Pipeline montage](docs/images/pipeline.png)
 
 ## Highlights
