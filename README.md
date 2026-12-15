@@ -102,7 +102,7 @@ lane-tracker/
 ### Install
 
 ```bash
-git clone https://github.com/<you>/lane-tracker.git
+git clone https://github.com/Tllr/lane-tracker.git
 cd lane-tracker
 pip install -r requirements.txt
 ```
