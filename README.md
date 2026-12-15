@@ -171,13 +171,12 @@ Lane error and steering are sent at 20 Hz.
 
 ## Results
 
-<!-- TODO: fill in with your real numbers -->
 
 | Metric | Value |
 |---|---|
-| Mask-quality CNN test accuracy | _TODO_ |
-| Pipeline throughput (resolution, hardware) | _TODO_ FPS |
-| Test footage | _TODO_ |
+| Mask-quality CNN test accuracy | ~90% |
+| Pipeline throughput (resolution, hardware) | 70-90FPS, Intel Pavilion Laptop |
+
 
 ## Limitations and future work
 
