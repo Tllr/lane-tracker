@@ -132,7 +132,7 @@ Console commands (typed in the terminal): `steer <-1..1>`, `speed <0..255>`, `ge
 ### Train your own mask-quality model
 
 1. Run the tracker; every mask is saved to `mask_samples/`.
-2. Sort the masks into `dataset/good/` and `dataset/bad/`.
+2. Sort the masks into `dataset/good/` and `dataset/bad/` using manual_classifier.py.
 3. Train:
    ```bash
    python train_mask_cnn.py
