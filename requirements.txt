@@ -1,0 +1,6 @@
+opencv-python
+numpy
+torch
+matplotlib
+keyboard
+PyQt5          # only needed for the Qt5Agg matplotlib line
